@@ -22,7 +22,7 @@ i collect old devices and hardware, then open them, repair them and get them wor
 - **cameras** — nikon d3200, olympus t-100
 - **small computers** — raspberry pi 5, asus chromebook, the thinkpad l380
 
-the full list lives in [my notion collection](https://app.notion.com/p/exyvt-s-tech-collection-369d59f5d2268015b659f4e4fca382f6).
+the full list lives on [my notion page](https://app.notion.com/p/exyvt-s-tech-collection-369d59f5d2268015b659f4e4fca382f6?source=copy_link).
 
 ## music
 
