@@ -2,9 +2,9 @@
   <img src="assets/banner.png" alt="exyvt" width="100%" />
 </div>
 
-i'm exyvt (lilith). i'm a self-taught swift and ios developer, and i make music. i build small, careful apps for apple platforms, and i release my own music on exy records.
+i'm exyvt (lilith). i'm a self-taught photographer and a hobby developer, and i make music. i build small, careful apps, and i release my own music on exy records.
 
-most of my work happens on a macbook air m5. the thinkpad l380 is for the windows-only things.
+most of my work happens on a macbook air m5.
 
 ## what i work on
 
@@ -18,7 +18,7 @@ i collect old devices and hardware, then open them, repair them and get them wor
 
 - **phones** — from an iphone 4 and a nokia c1-01 to a lumia 640 and a galaxy note 10+
 - **handhelds and consoles** — psp-1000, a mario game & watch, playstation 2 slim, wii, xbox one x
-- **audio** — numark party mix mkii controller, sony speakers, a desk amplifier on philips speakers
+- **audio** — numark party mix mkii controller, multiple sony speakers, a desk amplifier on philips speakers
 - **cameras** — nikon d3200, olympus t-100
 - **small computers** — raspberry pi 5, asus chromebook, the thinkpad l380
 
