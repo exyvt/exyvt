@@ -2,42 +2,42 @@
   <img src="assets/banner.svg" alt="exyvt" width="100%" />
 </div>
 
-I'm exyvt (Lilith). I'm a self-taught Swift and iOS developer, and I make music. I build small, careful apps for Apple platforms, and I release my own music on Exy Records.
+i'm exyvt (lilith). i'm a self-taught swift and ios developer, and i make music. i build small, careful apps for apple platforms, and i release my own music on exy records.
 
-Most of my work happens on a MacBook Air M5. The ThinkPad L380 is for the Windows-only things.
+most of my work happens on a macbook air m5. the thinkpad l380 is for the windows-only things.
 
 ## what i work on
 
-**[tonal](https://github.com/exyvt/tonal)** — a SwiftUI client for Last.fm. Listening stats, scrobble history, artist and album discovery, and scrobbling from the app. About 4,100 lines of Swift. The repo has a demo video with screenshots. ListenBrainz support is planned.
+**[tonal](https://github.com/exyvt/tonal)** — a swiftui client for last.fm. listening stats, scrobble history, artist and album discovery, and scrobbling from the app. about 4,100 lines of swift. the repo has a demo video with screenshots. listenbrainz support is planned.
 
-**[a-amu-ios](https://github.com/exyvt/a-amu-ios)** — an iOS webview client, written in Swift.
+**[a-amu-ios](https://github.com/exyvt/a-amu-ios)** — an ios webview client, written in swift.
 
 ## what i tinker with
 
-I collect old devices and hardware, then open them, repair them and get them working again.
+i collect old devices and hardware, then open them, repair them and get them working again.
 
-- **phones** — from an iPhone 4 and a Nokia C1-01 to a Lumia 640 and a Galaxy Note 10+
-- **handhelds and consoles** — PSP-1000, a Mario Game & Watch, PlayStation 2 Slim, Wii, Xbox One X
-- **audio** — Numark Party Mix MKII controller, Sony speakers, a desk amplifier on Philips speakers
-- **cameras** — Nikon D3200, Olympus T-100
-- **small computers** — Raspberry Pi 5, Asus Chromebook, the ThinkPad L380
+- **phones** — from an iphone 4 and a nokia c1-01 to a lumia 640 and a galaxy note 10+
+- **handhelds and consoles** — psp-1000, a mario game & watch, playstation 2 slim, wii, xbox one x
+- **audio** — numark party mix mkii controller, sony speakers, a desk amplifier on philips speakers
+- **cameras** — nikon d3200, olympus t-100
+- **small computers** — raspberry pi 5, asus chromebook, the thinkpad l380
 
-The full list lives in [my Notion collection](https://app.notion.com/p/exyvt-s-tech-collection-369d59f5d2268015b659f4e4fca382f6).
+the full list lives in [my notion collection](https://app.notion.com/p/exyvt-s-tech-collection-369d59f5d2268015b659f4e4fca382f6).
 
 ## music
 
-I write and produce music as **exyvt**, with about 3,000 monthly listeners on Spotify. I put it out on my own label, Exy Records.
+i write and produce music as **exyvt**, with about 3,000 monthly listeners on spotify. i put it out on my own label, exy records.
 
 ## interests
 
-- **games** — Deltarune, Celeste
+- **games** — deltarune, celeste
 - **image** — photography, videography
-- **sound** — violin, accordion, music production, DJing
+- **sound** — violin, accordion, music production, djing
 - **hands** — tinkering, taking things apart
 
 ## links
 
-- GitHub — [github.com/exyvt](https://github.com/exyvt)
-- LinkedIn — [linkedin.com/in/exyvt](https://www.linkedin.com/in/exyvt)
-- Telegram — [t.me/exyvt](https://t.me/exyvt)
-- YouTube — [youtube.com/@exyvt](https://www.youtube.com/@exyvt)
+- github — [github.com/exyvt](https://github.com/exyvt)
+- linkedin — [linkedin.com/in/exyvt](https://www.linkedin.com/in/exyvt)
+- telegram — [t.me/exyvt](https://t.me/exyvt)
+- youtube — [youtube.com/@exyvt](https://www.youtube.com/@exyvt)
