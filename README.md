@@ -22,7 +22,7 @@ I collect old devices and hardware, then open them, repair them and get them wor
 - **cameras** — Nikon D3200, Olympus T-100
 - **small computers** — Raspberry Pi 5, Asus Chromebook, the ThinkPad L380
 
-The full list lives in Notion.
+The full list lives in [my Notion collection](https://app.notion.com/p/exyvt-s-tech-collection-369d59f5d2268015b659f4e4fca382f6).
 
 ## music
 
@@ -30,7 +30,10 @@ I write and produce music as **exyvt**, with about 3,000 monthly listeners on Sp
 
 ## interests
 
-Deltarune, Celeste, photography, videography, DJing, tinkering, violin, accordion, music production.
+- **games** — Deltarune, Celeste
+- **image** — photography, videography
+- **sound** — violin, accordion, music production, DJing
+- **hands** — tinkering, taking things apart
 
 ## links
 
