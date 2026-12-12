@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="exyvt" width="100%" />
+  <img src="assets/banner.png" alt="exyvt" width="100%" />
 </div>
 
 i'm exyvt (lilith). i'm a self-taught swift and ios developer, and i make music. i build small, careful apps for apple platforms, and i release my own music on exy records.
