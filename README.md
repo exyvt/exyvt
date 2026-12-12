@@ -38,6 +38,5 @@ i write and produce music as **exyvt**, with about 3,000 monthly listeners on sp
 ## links
 
 - github — [github.com/exyvt](https://github.com/exyvt)
-- linkedin — [linkedin.com/in/exyvt](https://www.linkedin.com/in/exyvt)
 - telegram — [t.me/exyvt](https://t.me/exyvt)
 - youtube — [youtube.com/@exyvt](https://www.youtube.com/@exyvt)
