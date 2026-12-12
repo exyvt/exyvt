@@ -35,8 +35,8 @@
     <circle cx="968" cy="156" r="92" fill="none" stroke="url(#coral)" stroke-width="1.5" opacity="0.30"/>
     <circle cx="968" cy="156" r="7" fill="#FF8FA1" opacity="0.85"/>
 
-    <rect x="820" y="262" width="110" height="28" rx="14" fill="url(#blue)" opacity="0.30"/>
-    <rect x="942" y="262" width="44" height="28" rx="14" fill="url(#coral)" opacity="0.52"/>
+    <rect x="700" y="270" width="110" height="28" rx="14" fill="url(#blue)" opacity="0.30"/>
+    <rect x="822" y="270" width="44" height="28" rx="14" fill="url(#coral)" opacity="0.52"/>
   </g>
 
   <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="31.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
