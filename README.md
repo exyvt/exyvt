@@ -12,6 +12,8 @@ most of my work happens on a macbook air m5.
 
 **[a-amu-ios](https://github.com/exyvt/a-amu-ios)** — an ios webview client, written in swift.
 
+**[frigga v5z trip read](https://gist.github.com/exyvt/70acf9532fd88d393f839ab54fd9ad97)** — getting data off of a single-use shipment tracker.
+
 ## what i tinker with
 
 i collect old devices and hardware, then open them, repair them and get them working again.
