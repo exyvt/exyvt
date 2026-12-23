@@ -10,7 +10,7 @@ most of my work happens on a macbook air m5.
 
 **[tonal](https://github.com/exyvt/tonal)** — a swiftui client for last.fm. listening stats, scrobble history, artist and album discovery, and scrobbling from the app. about 4,100 lines of swift. the repo has a demo video with screenshots. listenbrainz support is planned.
 
-**[a-amu-ios](https://github.com/exyvt/a-amu-ios)** — an ios webview client, written in swift.
+**[a-amu-ios](https://github.com/exyvt/a-amu-ios)** — an ios client for a social platfom that [my boyfriend](https://github.com/ralseimai) made
 
 **[frigga v5z trip read](https://gist.github.com/exyvt/70acf9532fd88d393f839ab54fd9ad97)** — getting data off of a single-use shipment tracker.
 
@@ -41,6 +41,6 @@ my latest release is **[shift9](https://zlink.bond/shift9)**, it is the first so
 
 ## links
 
-- github — [github.com/exyvt](https://github.com/exyvt)
+- github — [github.com/exyvt](https://github.com/exyvt) (you are currently on it though so idk why you'd need it)
 - telegram — [t.me/exyvt](https://t.me/exyvt)
 - youtube — [youtube.com/@exyvt](https://www.youtube.com/@exyvt)
