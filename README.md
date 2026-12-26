@@ -30,7 +30,7 @@ the full list lives on [my notion page](https://app.notion.com/p/exyvt-s-tech-co
 
 i write and produce music as **exyvt**, with about 3,000 monthly listeners on spotify. i put it out on my own label, exy records.
 
-my latest release is **[shift9](https://zlink.bond/shift9)**, it is the first song i coded in ruby.
+my latest release is **[shift9](https://github.com/exyvt/shift9)**, it is the first song i coded in ruby.
 
 ## interests
 
