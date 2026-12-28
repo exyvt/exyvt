@@ -1,4 +1,4 @@
-[![GitBuddy rank](https://gitbuddy-project.vercel.app/api/card?user=exyvt)](https://gitbuddy-project.vercel.app/leaderboard)
+
 <div align="center">
   <img src="assets/banner.png" alt="exyvt" width="100%" />
 </div>
